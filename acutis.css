@@ -1,0 +1,178 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  background-color: #f9fafc;
+  color: #333;
+}
+
+/* Barra de navegación */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(30, 58, 138, 0.9); /* azul profundo */
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  z-index: 1000;
+  backdrop-filter: blur(6px);
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #facc15; /* dorado */
+}
+
+/* Encabezado */
+header {
+  height: 70vh;
+  background: url("santos/acutis-header.jpg") no-repeat center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+header .overlay {
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  text-align: center;
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #facc15;
+  text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.7);
+}
+
+header p {
+  font-size: 1.2rem;
+  font-style: italic;
+}
+
+/* Secciones */
+.info-section {
+  padding: 4rem 8%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.info-section.reverse .info-content {
+  flex-direction: row-reverse;
+}
+
+.info-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: center;
+}
+
+.info-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.info-text h2 {
+  color: #1e3a8a;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  border-left: 6px solid #facc15;
+  padding-left: 1rem;
+}
+
+.info-text p {
+  font-size: 1rem;
+  color: #444;
+}
+
+.info-img {
+  flex: 1;
+  min-width: 280px;
+  text-align: center;
+}
+
+.info-img img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease;
+}
+
+.info-img img:hover {
+  transform: scale(1.05);
+}
+
+/* Botón flotante con imagen */
+#btnHome {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #95adca;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+#btnHome img {
+  width: 38px;
+  height: 38px;
+}
+
+#btnHome:hover {
+  background: #facc15;
+  transform: translateY(-3px);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #1e3a8a;
+  color: #fff;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+}
+
+/* Animación */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.info-section {
+  animation: fadeInUp 1s ease both;
+}

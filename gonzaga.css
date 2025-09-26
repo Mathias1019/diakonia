@@ -1,0 +1,59 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: "Segoe UI", sans-serif; }
+body { background: #f9f9fb; color: #333; line-height: 1.6; }
+
+/* NAV */
+nav {
+  position: fixed; top: 0; width: 100%;
+  background: rgba(40, 53, 147, 0.9);
+  padding: 12px 20px; text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  z-index: 1000;
+}
+nav a {
+  color: #cfd8dc; text-decoration: underline; text-underline-offset: 5px;
+  margin: 0 15px; font-weight: bold; font-size: 18px; transition: color 0.3s;
+}
+nav a:hover { color: #fff; }
+
+/* HEADER */
+header {
+  background: url('santos/gonzaga.jpg') no-repeat center center/cover;
+  height: 60vh; display: flex; align-items: center; justify-content: center;
+  text-align: center; color: white; margin-top: 50px;
+}
+header .overlay {
+  background: rgba(0,0,0,0.4); padding: 20px; border-radius: 12px;
+}
+header h1 { font-size: 3rem; margin-bottom: 10px; text-shadow: 2px 2px 6px rgba(0,0,0,0.7); }
+header p { font-size: 1.2rem; font-style: italic; }
+
+/* SECCIONES */
+.info-section {
+  max-width: 1000px; margin: 60px auto; padding: 40px 20px;
+  background: #fff; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.info-content { display: flex; align-items: center; gap: 30px; flex-wrap: wrap; }
+.info-text { flex: 1; }
+.info-text h2 { font-size: 1.8rem; font-weight: 700; color: #283593; margin-bottom: 15px; }
+.info-text p { font-size: 1rem; color: #444; line-height: 1.7; text-align: justify; }
+.info-img { flex: 1; text-align: center; }
+.info-img img { max-width: 100%; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+.reverse .info-content { flex-direction: row-reverse; }
+
+/* BOTÓN */
+#btnHome {
+  position: fixed; bottom: 20px; right: 20px;
+  background: #cfd8dc; color: #283593;
+  border: none; padding: 14px 18px; font-size: 16px;
+  border-radius: 25px; cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: background 0.3s, transform 0.2s;
+}
+#btnHome:hover { background: #b0bec5; transform: scale(1.1); }
+
+/* FOOTER */
+footer {
+  background: #283593; color: white; text-align: center;
+  padding: 15px; margin-top: 40px; font-size: 14px;
+}
